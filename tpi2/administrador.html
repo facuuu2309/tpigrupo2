@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Administrador</title>
+  <link rel="stylesheet" href="administrador.css">
+</head>
+<body>
+  <div class="login-container" id="login">
+    <h2>Iniciar sesión</h2>
+    <select id="rol">
+      <option value="">Seleccionar rol</option>
+      <option value="Administrador">Administrador</option>
+      <option value="secretaria">Secretaria</option>
+      <option value="preceptor">Preceptor</option>
+    </select>
+    <button id="btnLogin">Entrar</button>
+  </div>
+
+  <div class="container" id="panel" style="display:none;">
+    <h1>Administrador</h1>
+    <button id="cerrarSesion">Cerrar sesión</button>
+
+    <table id="tabla-admin">
+      <thead>
+        <tr>
+          <th>Septiembre</th>
+          <th>Lunes</th>
+          <th>Martes</th>
+          <th>Miércoles</th>
+          <th>Jueves</th>
+          <th>Viernes</th>
+          <th>Sábado</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="title">Profesores</td>
+          <td contenteditable="true">Fernández Mclovin</td>
+          <td contenteditable="true">Mariano Martínez</td>
+          <td contenteditable="true">Juan Gómez</td>
+          <td contenteditable="true">Ramón Gonzales</td>
+          <td contenteditable="true">Gustavo Pereyra</td>
+          <td contenteditable="true">Ramiro Calderón</td>
+        </tr>
+        <tr>
+          <td class="title">Cursos</td>
+          <td contenteditable="true">5° A C</td>
+          <td contenteditable="true">6° A A</td>
+          <td contenteditable="true">1° B</td>
+          <td contenteditable="true">5° A</td>
+          <td contenteditable="true">1° C</td>
+          <td contenteditable="true">2° A</td>
+        </tr>
+        <tr>
+          <td class="title">Horarios</td>
+          <td contenteditable="true">18:00 a 19:20</td>
+          <td contenteditable="true">22:25 a 23:30</td>
+          <td contenteditable="true">12:40 a 14:00</td>
+          <td contenteditable="true">21:00 a 22:20</td>
+          <td contenteditable="true">7:20 a 8:40</td>
+          <td contenteditable="true">9:00 a 10:20</td>
+        </tr>
+        <tr>
+          <td class="title">Motivo</td>
+          <td contenteditable="true">Licencia</td>
+          <td contenteditable="true">Artículo</td>
+          <td contenteditable="true">Licencia médica</td>
+          <td contenteditable="true">Artículo</td>
+          <td contenteditable="true">Licencia por estudio</td>
+          <td contenteditable="true">Artículo</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <button id="guardarCambios" class="guardar">Guardar Cambios</button>
+  </div>
+
+  <script src="administrador.js"></script>
+</body>
+</html>
